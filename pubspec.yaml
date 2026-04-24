@@ -1,0 +1,46 @@
+name: aegis
+description: "AI-First Emergency Orchestration for Hospitality - Project Aegis"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^2.24.2
+  cloud_firestore: ^4.14.0
+  firebase_database: ^10.4.0
+  firebase_auth: ^4.16.0
+  cloud_functions: ^4.6.0
+
+  # AI & Intelligence
+  google_generative_ai: ^0.4.7
+  speech_to_text: ^6.6.0
+
+  # State Management & Utilities
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  json_annotation: ^4.8.1
+  uuid: ^4.2.2
+
+  # UI & UX
+  google_fonts: ^6.1.0
+  flutter_spinkit: ^5.2.0
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.7
+  riverpod_generator: ^2.3.9
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+  # Add fonts and assets as needed later
